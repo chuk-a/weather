@@ -22,7 +22,7 @@ iqair_stations = [
     ("655ee265e6e0c82f596ac45b", "French Embassy"),
     ("65b0a99b8441ccadf01c0c77", "EU Delegation"),
     ("6821a8a4c40bbf0f2b1304d1", "Czech Embassy"),
-    ("696f1c1536e5461e2dad20b4", "Air V"),
+    ("6f12bdc051d1dc1e24bc", "Yarmag"),
     ("696ef79a8db9bc0e8091e24d", "CHD 9 Khoroo"),
     ("3e191f101dde82a1ccfc", "Mandakh Naran Tuv"),
     ("696ef7ad096d7ae05dbd288b", "CHD 6 Horoo"),
